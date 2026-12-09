@@ -364,7 +364,7 @@
     .info-card,.skill-card{flex:1; min-width:180px;}
     .hero-travel-photo,.hero-camera-photo{display:none;}
     .hero-arch-bg{width:240px; height:260px;}
-    .work-layout{grid-template-columns:1fr;}
+    .work-layout{grid-template-columns:1fr;padding-top:.75rem;}
     .work-sidebar{position:static; order:2;}
     .work-entries{order:1;}
     .journey-header{flex-direction:column;}
@@ -380,22 +380,22 @@
 
   /* MOBILE-ONLY HERO LAYOUT */
   @media(max-width:600px){
-    .work-entries{gap:.65rem;}
-    .work-tabs{display:flex;flex-wrap:nowrap;justify-content:space-between;align-items:center;gap:.35rem;width:100%;margin-bottom:.35rem;}
+    .work-tabs{display:flex;flex-wrap:nowrap;justify-content:space-between;align-items:center;gap:.35rem;width:100%;margin-bottom:1.5rem;}
     .work-tab{flex:1 1 0;min-width:0;text-align:center;white-space:nowrap;font-size:.68rem;letter-spacing:.04em;padding:0 0 .5rem;}
-    .tagline-main{font-size:.86rem;line-height:1.45;}
-    .tagline-main br:nth-of-type(2){display:inline;}
-    .journey-header{align-items:flex-start!important;}
+    .journey-header{flex-direction:row!important;align-items:flex-start!important;gap:.7rem;}
+    .journey-logo{flex-shrink:0;}
+    .journey-meta{min-width:0;}
     .journey-dates{align-self:flex-start;margin-left:auto;text-align:right;}
-    .hero-inner{display:flex;flex-direction:column;align-items:center;gap:1rem;padding:1.25rem 1rem 2rem;}
+    .hero{min-height:0;padding-bottom:.75rem;}
+    .hero-inner{display:flex;flex-direction:column;align-items:center;gap:1.5rem;padding:1.25rem 1rem 1rem;}
     .hero-center{order:1;width:100%;}
     .hero-left{order:2;display:flex;flex-direction:column;align-items:center;width:100%;gap:0;}
     .hero-left > .hero-travel-photo,
     .hero-left > .info-card{display:none;}
     .hero-left > .info-card:nth-of-type(2){display:flex;width:100%;max-width:500px;min-width:0;transform:none;}
     .hero-tagline-box{width:100%;max-width:500px;padding:1.25rem 1rem;}
-    .tagline-main{font-size:.95rem;line-height:1.5;}
-    .tagline-main br:nth-of-type(2){display:none;}
+    .tagline-main{font-size:.86rem;line-height:1.45;}
+    .tagline-main br{display:initial;}
     .hero-right{order:3;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));width:100%;gap:.75rem;padding-top:0;}
     .hero-right .skill-card{width:100%;min-width:0;padding:.75rem;transform:none;align-items:flex-start;}
     .hero-right .skill-icon{width:36px;height:36px;font-size:1.05rem;flex-shrink:0;}
