@@ -334,6 +334,13 @@
   .theme-arogya .pitch-deck-btn:hover{box-shadow:0 8px 20px rgba(241,111,82,.3);}
   .theme-arogya .pitch-deck-btn.outline{color:#b6533e;border-color:#f16f52;background:transparent;}
 
+  .theme-arogya .arogyaprinciples-grid .solution-icon,
+  .theme-arogya .arogyaprinciples-grid .solution-title,
+  .theme-arogya .arogyaprinciples-grid .solution-card p{color:#f16f52;}
+  .theme-arogya .arogyaprinciples-grid .solution-icon{font-family:Arial,sans-serif;font-size:1.55rem;font-weight:700;}
+  .theme-arogya .arogyametrics-grid .solution-icon{color:#f16f52;font-family:Arial,sans-serif;font-size:1.55rem;font-weight:600;line-height:1.2;min-height:1.9rem;}
+  .theme-arogya .arogyasource-note{font-size:.78rem;color:#777;}
+
   /* RESPONSIVE */
   @media(max-width:1000px){
     .hero-inner{grid-template-columns:1fr; padding:1.5rem;}
@@ -597,9 +604,6 @@
       <div class="journey-gallery" style="margin-top:1.2rem;margin-bottom:0;grid-template-columns:repeat(2,minmax(0,1fr));">
         <img src="arogya-cover.webp" alt="Arogya Med Care homepage hero and navigation" style="width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:10px;">
         <img src="arogya-services.webp" alt="Arogya Med Care healthcare services cards" style="width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:10px;">
-      </div>
-      <div style="display:flex;justify-content:flex-end;margin-top:1rem;">
-        <a href="https://www.arogyamedcare.com/" target="_blank" rel="noopener" onclick="event.stopPropagation();" style="font-size:.88rem;color:#f16f52;font-weight:700;">Live Website ↗</a>
       </div>
     </div>
 
@@ -1499,13 +1503,8 @@
       <div class="case-meta-card"><div class="case-meta-icon">🎨</div><div class="case-meta-label">My Role</div><div class="case-meta-value">Sole Website &amp; UI/UX Designer</div></div>
       <div class="case-meta-card"><div class="case-meta-icon">⏱️</div><div class="case-meta-label">Timeline</div><div class="case-meta-value">Fall 2026</div></div>
       <div class="case-meta-card"><div class="case-meta-icon">📦</div><div class="case-meta-label">Deliverables</div><div class="case-meta-value">Responsive Healthcare Website</div></div>
-      <div class="case-meta-card"><div class="case-meta-icon">🛠️</div><div class="case-meta-label">Platform</div><div class="case-meta-value">Wix</div></div>
       <div class="case-meta-card"><div class="case-meta-icon">🧭</div><div class="case-meta-label">Scope</div><div class="case-meta-value">Website Strategy · IA · UI/UX · Visual Design</div></div>
     </div>
-    <div class="case-btn-group" style="margin:1.2rem 0 2rem;">
-      <a href="https://www.arogyamedcare.com/" target="_blank" rel="noopener" class="pitch-deck-btn">Explore Live Website ↗</a>
-    </div>
-
     <div class="case-eyebrow">02 - The Challenge</div>
     <h3 class="case-h3">Making healthcare feel less complicated.</h3>
     <p class="case-body">The website needed to make 11 medical and wellness services easy to navigate while establishing trust and encouraging patients to take the next step. The challenge was to organize a significant amount of information without making the experience feel overwhelming.</p>
@@ -1513,7 +1512,7 @@
 
     <div class="case-eyebrow">03 - Design Principles</div>
     <h3 class="case-h3">Four principles guided the experience.</h3>
-    <div class="solution-grid">
+    <div class="solution-grid arogyaprinciples-grid">
       <div class="solution-card"><div class="solution-icon">♡</div><div class="solution-title">Human, not clinical</div><p>Use approachable imagery and reassuring language that put people before procedures.</p></div>
       <div class="solution-card"><div class="solution-icon">⌘</div><div class="solution-title">Clear, not overwhelming</div><p>Use structure and hierarchy to make complex medical services easier to understand.</p></div>
       <div class="solution-card"><div class="solution-icon">✧</div><div class="solution-title">Credible, not intimidating</div><p>Present provider, insurance, and care information in a reassuring, accessible way.</p></div>
@@ -1544,21 +1543,24 @@
     <div class="case-eyebrow">06 - Business Impact</div>
     <h3 class="case-h3">A measurable digital experience.</h3>
     <p class="case-body">Since the website launched on August 20, 2026, the supplied analytics show visitor engagement across the website.</p>
-    <div class="solution-grid">
-      <div class="solution-card"><div class="solution-icon">⏱️</div><div class="solution-title">4m 18s</div><p>Average session duration, reported as better than 59% of comparable sites.</p></div>
-      <div class="solution-card"><div class="solution-icon">↘</div><div class="solution-title">51%</div><p>Bounce rate, reported as better than 87% of comparable sites.</p></div>
+    <div class="solution-grid arogyametrics-grid">
+      <div class="solution-card"><div class="solution-icon">◷</div><div class="solution-title">4m 18s</div><p>Average session duration, reported as better than 59% of comparable sites.</p></div>
+      <div class="solution-card"><div class="solution-icon">⌁</div><div class="solution-title">51%</div><p>Bounce rate, reported as better than 87% of comparable sites.</p></div>
       <div class="solution-card"><div class="solution-icon">◉</div><div class="solution-title">730</div><p>Total sessions.</p></div>
-      <div class="solution-card"><div class="solution-icon">👥</div><div class="solution-title">572</div><p>Unique visitors.</p></div>
+      <div class="solution-card"><div class="solution-icon">♙</div><div class="solution-title">572</div><p>Unique visitors.</p></div>
       <div class="solution-card"><div class="solution-icon">▤</div><div class="solution-title">1,574</div><p>Page views.</p></div>
       <div class="solution-card"><div class="solution-icon">↗</div><div class="solution-title">2.16</div><p>Pages viewed per session.</p></div>
       <div class="solution-card"><div class="solution-icon">◎</div><div class="solution-title">49%</div><p>Visits exploring more than one page.</p></div>
     </div>
-    <p class="case-body" style="font-size:.78rem;color:#777;">Source: Website analytics supplied by the designer. Published August 20, 2026. Comparative performance figures are reported as provided.</p>
+    <p class="case-body arogyasource-note">Source: Website analytics taken from Wix Analytics. Published August 20, 2026. Comparative performance figures are reported as provided.</p>
 
     <div class="case-eyebrow">07 - What I Learned</div>
     <h3 class="case-h3">Good healthcare design builds confidence.</h3>
     <div class="case-pullquote">Good healthcare design isn't just about making information look better. It's about helping people feel more confident in their next decision.</div>
     <p class="case-body">Being the sole designer reinforced the importance of balancing business objectives, patient needs, visual storytelling, and usability within one cohesive digital experience.</p>
+    <div class="case-btn-group" style="margin:2rem 0 .5rem;padding-top:1.6rem;border-top:1px solid var(--line);">
+      <a href="https://www.arogyamedcare.com/" target="_blank" rel="noopener" class="pitch-deck-btn">Explore Live Website ↗</a>
+    </div>
   </div>
 </div>
 
