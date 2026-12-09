@@ -320,6 +320,41 @@
   border: 1px solid rgba(0,0,0,0.06);
 }
 
+
+  /* AROGYA MED CARE case study */
+  .arogya-card .journey-logo{background:#dcebe7;color:#245d55;}
+  .arogya-card .journey-tag{background:#e5f0ed;color:#245d55;}
+  .arogya-card .view-work-pill{background:#245d55;}
+  .arogya-mark{display:flex;align-items:center;justify-content:center;width:100%;height:100%;font-family:'DM Serif Display',serif;font-size:2rem;color:#245d55;letter-spacing:-.06em;}
+  .arogya-hero{min-height:270px;background:linear-gradient(125deg,#e6f0ec 0%,#f5f1e9 58%,#d9e8e2 100%);display:flex;align-items:center;justify-content:space-between;gap:2rem;padding:3rem;border-radius:12px;margin:0 0 2rem;overflow:hidden;}
+  .arogya-hero-copy{max-width:620px;}
+  .arogya-hero-kicker{font-size:.75rem;letter-spacing:.16em;text-transform:uppercase;color:#47776e;font-weight:700;margin-bottom:1rem;}
+  .arogya-hero h2{font-family:'DM Serif Display',serif;font-size:clamp(2.4rem,5vw,4.4rem);font-weight:400;line-height:.98;color:#245d55;margin:0 0 1rem;}
+  .arogya-hero p{max-width:520px;color:#435d56;line-height:1.7;margin:0;}
+  .arogya-orbit{width:170px;height:170px;min-width:170px;border:1px solid rgba(36,93,85,.28);border-radius:50%;display:grid;place-items:center;position:relative;color:#245d55;font-family:'DM Serif Display',serif;font-size:2.4rem;}
+  .arogya-orbit:before,.arogya-orbit:after{content:"";position:absolute;border:1px solid rgba(36,93,85,.2);border-radius:50%;inset:15px;}
+  .arogya-orbit:after{inset:32px;}
+  .arogya-section{margin:2.5rem 0;}
+  .arogya-section h3{font-family:'DM Serif Display',serif;font-weight:400;font-size:1.8rem;color:#245d55;margin:0 0 .7rem;}
+  .arogya-section p{line-height:1.75;color:#4d5551;}
+  .arogya-section .arogya-lead{font-size:1.12rem;color:#283b36;max-width:850px;}
+  .arogya-principles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin-top:1.2rem;}
+  .arogya-principle{background:#edf3f0;border-radius:10px;padding:1.3rem;}
+  .arogya-principle strong{display:block;color:#245d55;margin-bottom:.45rem;}
+  .arogya-principle p{font-size:.92rem;margin:0;}
+  .arogya-journey{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.7rem;margin-top:1.2rem;}
+  .arogya-step{background:#f2f3ef;border-radius:9px;padding:1rem;min-height:105px;}
+  .arogya-step span{display:block;font-size:.72rem;letter-spacing:.1em;color:#66847b;font-weight:700;margin-bottom:.55rem;}
+  .arogya-step strong{font-size:.92rem;color:#344b44;}
+  .arogya-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin:1.2rem 0;}
+  .arogya-metric{background:#edf3f0;border-radius:10px;padding:1.3rem;min-height:120px;}
+  .arogya-metric b{display:block;font-family:'DM Serif Display',serif;font-size:2.1rem;font-weight:400;color:#245d55;line-height:1.1;margin-bottom:.5rem;}
+  .arogya-metric span{font-size:.83rem;color:#4d625b;line-height:1.4;display:block;}
+  .arogya-note{font-size:.78rem;color:#707873;line-height:1.6;}
+  .arogya-cta{display:inline-flex;align-items:center;gap:.5rem;background:#245d55;color:white!important;text-decoration:none;padding:.85rem 1.25rem;border-radius:999px;font-weight:700;margin-top:.7rem;}
+  .arogya-cta:hover{background:#19483f;}
+  @media(max-width:700px){.arogya-hero{padding:1.6rem;min-height:0;}.arogya-orbit{width:90px;height:90px;min-width:90px;font-size:1.5rem;}.arogya-principles{grid-template-columns:1fr;}.arogya-journey{grid-template-columns:repeat(2,minmax(0,1fr));}.arogya-metrics{grid-template-columns:repeat(2,minmax(0,1fr));}}
+
   /* RESPONSIVE */
   @media(max-width:1000px){
     .hero-inner{grid-template-columns:1fr; padding:1.5rem;}
@@ -605,6 +640,27 @@
       <div class="journey-gallery" style="margin-top:1.2rem; margin-bottom:0; grid-template-columns:repeat(2,1fr);">
         <img src="relaycover.png" alt="Relay dashboard screen.">
         <img src="relaydashboard.png" alt="Relay handoff flow screen.">
+      </div>
+    </div>
+
+
+    <!-- Arogya Med Care -->
+    <div class="journey-entry case-study-card arogyamedcare-card arogyacard" onclick="document.getElementById('arogya-modal').classList.add('open')" onmousemove="var r=this.getBoundingClientRect(); var p=this.querySelector('.view-work-pill'); p.style.left=(event.clientX-r.left)+'px'; p.style.top=(event.clientY-r.top)+'px';" role="button" tabindex="0" onkeydown="if(event.key==='Enter' || event.key===' '){event.preventDefault();this.click();}">
+      <span class="view-work-pill">View Work</span>
+      <div class="journey-header" style="align-items:stretch;">
+        <div class="journey-logo" style="width:80px;height:80px;border-radius:10px;overflow:hidden;"><div class="arogya-mark" aria-label="Arogya Med Care">A+</div></div>
+        <div class="journey-meta">
+          <div class="org" style="font-size:1.6rem;color:#245d55;">Arogya Med Care</div>
+          <div class="role" style="font-weight:400;">Designing a Digital Healthcare Experience That Makes Finding Care Feel More Human</div>
+        </div>
+        <div class="journey-dates">Fall 2026</div>
+      </div>
+      <div class="journey-tags">
+        <span class="journey-tag">Website Design</span><span class="journey-tag">UI/UX Design</span><span class="journey-tag">Wix</span><span class="journey-tag">Information Architecture</span><span class="journey-tag">Visual Design</span><span class="journey-tag">Responsive Design</span>
+      </div>
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;margin-top:1.2rem;">
+        <span style="font-size:.88rem;color:#58645f;">Healthcare · Newport Beach, California</span>
+        <a href="https://www.arogyamedcare.com/" target="_blank" rel="noopener" onclick="event.stopPropagation();" style="font-size:.88rem;color:#245d55;font-weight:700;">Live Website ↗</a>
       </div>
     </div>
 
@@ -1446,6 +1502,108 @@
 <div style="text-align:center; padding-bottom:2.5rem; font-size:.8rem; color:var(--soft); font-style:italic; letter-spacing:.02em;">
   Designed with Love, Coffee &amp; Claude ☕
 </div>
+
+
+<!-- AROGYA MED CARE CASE STUDY -->
+<div class="modal-overlay" id="arogya-modal" onclick="if(event.target===this){this.classList.remove('open')}">
+  <div class="modal-window">
+    <div class="modal-close-wrap"><button class="modal-close" onclick="document.getElementById('arogya-modal').classList.remove('open')" aria-label="Close">✕</button></div>
+
+    <div class="arogya-hero">
+      <div class="arogya-hero-copy">
+        <div class="arogya-hero-kicker">Website Design · Healthcare</div>
+        <h2>Arogya<br>Med Care</h2>
+        <p>Designing a digital healthcare experience that makes finding care feel more human.</p>
+      </div>
+      <div class="arogya-orbit" aria-hidden="true">A+</div>
+    </div>
+
+    <div class="case-meta-grid">
+      <div><span class="case-meta-label">My Role</span><strong>Sole Website &amp; UI/UX Designer</strong></div>
+      <div><span class="case-meta-label">Timeline</span><strong>Fall 2026</strong></div>
+      <div><span class="case-meta-label">Deliverables</span><strong>Responsive Healthcare Website</strong></div>
+      <div><span class="case-meta-label">Platform</span><strong>Wix</strong></div>
+      <div><span class="case-meta-label">Scope</span><strong>Strategy · IA · UI/UX · Visual Design</strong></div>
+    </div>
+    <a class="arogya-cta" href="https://www.arogyamedcare.com/" target="_blank" rel="noopener">Explore Live Website ↗</a>
+
+    <section class="arogya-section">
+      <div class="case-eyebrow">01 — Designing Healthcare Around People</div>
+      <h3>Healthcare is personal. Its digital experience should be too.</h3>
+      <p class="arogya-lead">Healthcare can feel overwhelming. Finding the right provider, understanding available treatments, and navigating insurance shouldn't add to that complexity.</p>
+      <p>Arogya Med Care is a healthcare practice in Newport Beach, California, offering primary care, preventive healthcare, and specialized medical and wellness services. As the sole designer, I set out to create a digital experience that balances medical credibility with human warmth — making healthcare information easier to discover, understand, and act on.</p>
+    </section>
+
+    <section class="arogya-section">
+      <div class="case-eyebrow">02 — The Challenge</div>
+      <h3>Making healthcare feel less complicated.</h3>
+      <p>A healthcare website needs to communicate a significant amount of information without overwhelming patients. With 11 medical and wellness services to make discoverable, Arogya Med Care needed an experience that could organize complex information, establish trust, and encourage patients to take the next step.</p>
+      <p class="arogya-lead"><em>How might we design a healthcare website that feels approachable, communicates credibility, and makes accessing care more intuitive?</em></p>
+    </section>
+
+    <section class="arogya-section">
+      <div class="case-eyebrow">03 — Design Principles</div>
+      <h3>Four principles guided the experience.</h3>
+      <div class="arogya-principles">
+        <div class="arogya-principle"><strong>Human, not clinical</strong><p>Approachable imagery and reassuring messaging that put people before procedures.</p></div>
+        <div class="arogya-principle"><strong>Clear, not overwhelming</strong><p>Structured information and intentional visual hierarchy to simplify complex medical services.</p></div>
+        <div class="arogya-principle"><strong>Credible, not intimidating</strong><p>Provider credentials, insurance information, and patient stories to support informed decisions.</p></div>
+        <div class="arogya-principle"><strong>Actionable, not complicated</strong><p>Clear appointment pathways and contact options that make taking the next step easier.</p></div>
+      </div>
+    </section>
+
+    <section class="arogya-section">
+      <div class="case-eyebrow">04 — Information Architecture</div>
+      <h3>Organizing the experience around patient needs.</h3>
+      <p>Rather than presenting healthcare as one long list of offerings, I structured the experience around the questions patients may have: What care is available? Who will treat me? Is my insurance accepted? How do I schedule an appointment?</p>
+      <div class="arogya-journey" aria-label="Patient information journey">
+        <div class="arogya-step"><span>01</span><strong>Discover care</strong></div>
+        <div class="arogya-step"><span>02</span><strong>Explore services</strong></div>
+        <div class="arogya-step"><span>03</span><strong>Build confidence</strong></div>
+        <div class="arogya-step"><span>04</span><strong>Take the next step</strong></div>
+      </div>
+      <p class="arogya-note">Conceptual patient-navigation structure showing the intended information flow.</p>
+    </section>
+
+    <section class="arogya-section">
+      <div class="case-eyebrow">05 — Visual Design &amp; Website Experience</div>
+      <h3>Professional credibility meets everyday warmth.</h3>
+      <p>The visual direction brings together human-centered photography, thoughtful typography, generous spacing, and structured layouts to create an approachable healthcare experience. Each section serves a distinct purpose, guiding visitors from discovering the practice to exploring treatments, meeting providers, understanding insurance coverage, and contacting the medical team.</p>
+      <div class="arogya-principles">
+        <div class="arogya-principle"><strong>Homepage</strong><p>Establishing trust and introducing the practice.</p></div>
+        <div class="arogya-principle"><strong>Services overview</strong><p>Making 11 healthcare offerings easier to discover.</p></div>
+        <div class="arogya-principle"><strong>Individual service page</strong><p>Presenting medical information in a clear, approachable format.</p></div>
+        <div class="arogya-principle"><strong>Mobile experience</strong><p>Supporting responsive browsing and appointment pathways.</p></div>
+      </div>
+      <a class="arogya-cta" href="https://www.arogyamedcare.com/" target="_blank" rel="noopener">View the Website ↗</a>
+    </section>
+
+    <section class="arogya-section">
+      <div class="case-eyebrow">06 — Business Impact</div>
+      <h3>Design that delivers measurable results.</h3>
+      <p>Since its launch on August 20, 2026, the website has demonstrated visitor engagement and performance compared with other websites in its category.</p>
+      <div class="arogya-metrics">
+        <div class="arogya-metric"><b>4m 18s</b><span>Average session duration · better than 59% of comparable sites</span></div>
+        <div class="arogya-metric"><b>51%</b><span>Bounce rate · better than 87% of comparable sites</span></div>
+        <div class="arogya-metric"><b>730</b><span>Total sessions</span></div>
+        <div class="arogya-metric"><b>572</b><span>Unique visitors</span></div>
+        <div class="arogya-metric"><b>1,574</b><span>Page views</span></div>
+        <div class="arogya-metric"><b>2.16</b><span>Pages viewed per session</span></div>
+        <div class="arogya-metric"><b>49%</b><span>Visits exploring more than one page</span></div>
+      </div>
+      <p class="arogya-note">Source: Website analytics supplied by the designer. Published August 20, 2026. Comparative performance figures are reported as provided.</p>
+      <p>With a bounce rate outperforming 87% of comparable websites, the results suggest that visitors are engaging with the content and exploring the practice beyond their initial landing page.</p>
+    </section>
+
+    <section class="arogya-section">
+      <div class="case-eyebrow">07 — What I Learned</div>
+      <h3>Good healthcare design builds confidence.</h3>
+      <p class="arogya-lead"><em>Good healthcare design isn't just about making information look better. It's about making people feel more confident in their next decision.</em></p>
+      <p>Being the sole designer reinforced the importance of balancing business objectives, patient needs, visual storytelling, and usability within a single cohesive digital experience. This project demonstrates how thoughtful website design can make complex services more approachable while supporting measurable visitor engagement.</p>
+    </section>
+  </div>
+</div>
+
 
 </body>
 </html>
