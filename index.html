@@ -341,6 +341,22 @@
   .theme-arogya .arogyametrics-grid .solution-icon{color:#f16f52;font-family:Arial,sans-serif;font-size:1.55rem;font-weight:600;line-height:1.2;min-height:1.9rem;}
   .theme-arogya .arogyasource-note{font-size:.78rem;color:#777;}
 
+
+  /* AROGYA CARD + MODAL LAYOUT REFINEMENTS */
+  .arogyacard{overflow:hidden;}
+  .arogyacard .journey-header,.arogyacard .journey-tags,.arogyacard .journey-gallery{position:relative;z-index:1;min-width:0;}
+  .arogyacard .journey-gallery{width:100%;max-width:100%;grid-template-columns:repeat(2,minmax(0,1fr))!important;grid-auto-rows:auto!important;gap:.8rem;overflow:hidden;border-radius:10px;}
+  .arogyacard .journey-gallery img{display:block;width:100%;height:auto!important;min-width:0;aspect-ratio:16/9;object-fit:cover;border-radius:10px;}
+  .theme-arogya .case-hero-img{display:block;width:calc(100% + 5rem)!important;max-width:none!important;height:auto!important;aspect-ratio:16/9;object-fit:cover;object-position:center top;margin:-2.5rem -2.5rem 1.5rem!important;border-radius:12px 12px 0 0;}
+  .theme-arogya .arogyaprinciples-grid .solution-title,
+  .theme-arogya .arogyaprinciples-grid .solution-card p{color:#2b2b2b;}
+  .theme-arogya .arogyaprinciples-grid .solution-icon{color:#f16f52;}
+  .theme-arogya .arogyametrics-grid{grid-template-columns:repeat(4,minmax(0,1fr));}
+  .theme-arogya .arogyametrics-grid .solution-card{min-width:0;}
+  @media(max-width:1000px){
+    .theme-arogya .case-hero-img{width:calc(100% + 3rem)!important;margin:-1.5rem -1.5rem 1.5rem!important;aspect-ratio:16/9;height:auto!important;}
+  }
+
   /* RESPONSIVE */
   @media(max-width:1000px){
     .hero-inner{grid-template-columns:1fr; padding:1.5rem;}
@@ -591,7 +607,7 @@
     <div class="journey-entry case-study-card arogyacard" onclick="document.getElementById('arogya-modal').classList.add('open')" onmousemove="var r=this.getBoundingClientRect(); var p=this.querySelector('.view-work-pill'); p.style.left=(event.clientX-r.left)+'px'; p.style.top=(event.clientY-r.top)+'px';" role="button" tabindex="0" onkeydown="if(event.key==='Enter' || event.key===' '){event.preventDefault();this.click();}">
       <span class="view-work-pill">View Work</span>
       <div class="journey-header" style="align-items:stretch;">
-        <div class="journey-logo" style="width:80px;height:80px;border-radius:10px;overflow:hidden;background:#fff;"><img src="AMClogotransparent.png" alt="Arogya Med Care logo" style="width:100%;height:100%;object-fit:contain;padding:5px;"></div>
+        <div class="journey-logo" style="width:80px;height:80px;border-radius:10px;overflow:hidden;background:#fff;border:2px solid #cfe6f5;"><img src="AMClogotransparent.png" alt="Arogya Med Care logo" style="width:100%;height:100%;object-fit:contain;padding:5px;"></div>
         <div class="journey-meta">
           <div class="org" style="font-size:1.6rem;color:#f16f52;">Arogya Med Care</div>
           <div class="role" style="font-weight:400;">Designing a Digital Healthcare Experience That Makes Finding Care Feel More Human</div>
@@ -599,7 +615,7 @@
         <div class="journey-dates">Fall 2026</div>
       </div>
       <div class="journey-tags">
-        <span class="journey-tag">Healthcare UX</span><span class="journey-tag">Website Strategy</span><span class="journey-tag">UI/UX Design</span><span class="journey-tag">Information Architecture</span><span class="journey-tag">Patient-Centered Design</span><span class="journey-tag">Visual Design</span><span class="journey-tag">Responsive Web Design</span>
+        <span class="journey-tag">Healthcare UX</span><span class="journey-tag">Website Strategy</span><span class="journey-tag">UI/UX Design</span><span class="journey-tag">Information Architecture</span><span class="journey-tag">Patient-Centered Design</span><span class="journey-tag">Visual Design</span><span class="journey-tag">Responsive Web Design</span><span class="journey-tag">Appointment Booking Experience</span>
       </div>
       <div class="journey-gallery" style="margin-top:1.2rem;margin-bottom:0;grid-template-columns:repeat(2,minmax(0,1fr));">
         <img src="arogya-cover.png" alt="Arogya Med Care homepage hero and navigation" style="width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:10px;">
@@ -1547,6 +1563,7 @@
       <div class="solution-card"><div class="solution-icon">▤</div><div class="solution-title">1,574</div><p>Page views.</p></div>
       <div class="solution-card"><div class="solution-icon">↗</div><div class="solution-title">2.16</div><p>Pages viewed per session.</p></div>
       <div class="solution-card"><div class="solution-icon">◎</div><div class="solution-title">49%</div><p>Visits exploring more than one page.</p></div>
+      <div class="solution-card"><div class="solution-icon">✓</div><div class="solution-title">15+</div><p>Appointments scheduled.</p></div>
     </div>
     <p class="case-body arogyasource-note">Source: Website analytics taken from Wix Analytics. Published August 20, 2026. Comparative performance figures are reported as provided.</p>
 
@@ -1555,7 +1572,7 @@
     <div class="case-pullquote">Good healthcare design isn't just about making information look better. It's about helping people feel more confident in their next decision.</div>
     <p class="case-body">Being the sole designer reinforced the importance of balancing business objectives, patient needs, visual storytelling, and usability within one cohesive digital experience.</p>
     <div class="case-btn-group" style="margin:2rem 0 .5rem;padding-top:1.6rem;border-top:1px solid var(--line);">
-      <a href="https://www.arogyamedcare.com/" target="_blank" rel="noopener" class="pitch-deck-btn">Explore Live Website ↗</a>
+      <a href="https://www.arogyamedcare.com/" target="_blank" rel="noopener" class="pitch-deck-btn">Live Website ↗</a>
     </div>
   </div>
 </div>
