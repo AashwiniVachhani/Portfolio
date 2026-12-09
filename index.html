@@ -211,7 +211,7 @@
   .journey-meta{flex:1;}
   .journey-meta .org{font-size:1.2rem; font-weight:700;}
   .journey-meta .role{font-size:.95rem; font-weight:600; color:#555; margin:.2rem 0 .6rem;}
-  .journey-dates{font-size:.85rem; color:var(--soft); white-space:nowrap; flex-shrink:0;}
+  .journey-dates{font-size:.85rem; color:var(--soft); white-space:nowrap; flex-shrink:0; align-self:flex-start; margin-left:auto; text-align:right;}
  .journey-ig-link{position:absolute; top:-16px; right:-16px; width:44px; height:44px; border-radius:50%; background:#fff; box-shadow:0 4px 14px rgba(0,0,0,0.15); display:flex; align-items:center; justify-content:center; color:var(--rose); z-index:5; transition:transform .2s ease, box-shadow .2s ease;}
 .journey-ig-link:hover{transform:scale(1.1) rotate(-4deg); box-shadow:0 6px 18px rgba(0,0,0,0.2);}
 .journey-ig-link svg{width:24px; height:24px;}
@@ -380,8 +380,13 @@
 
   /* MOBILE-ONLY HERO LAYOUT */
   @media(max-width:600px){
-    .work-tabs{display:flex;flex-wrap:nowrap;justify-content:space-between;align-items:center;gap:.35rem;width:100%;}
+    .work-entries{gap:.65rem;}
+    .work-tabs{display:flex;flex-wrap:nowrap;justify-content:space-between;align-items:center;gap:.35rem;width:100%;margin-bottom:.35rem;}
     .work-tab{flex:1 1 0;min-width:0;text-align:center;white-space:nowrap;font-size:.68rem;letter-spacing:.04em;padding:0 0 .5rem;}
+    .tagline-main{font-size:.86rem;line-height:1.45;}
+    .tagline-main br:nth-of-type(2){display:inline;}
+    .journey-header{align-items:flex-start!important;}
+    .journey-dates{align-self:flex-start;margin-left:auto;text-align:right;}
     .hero-inner{display:flex;flex-direction:column;align-items:center;gap:1rem;padding:1.25rem 1rem 2rem;}
     .hero-center{order:1;width:100%;}
     .hero-left{order:2;display:flex;flex-direction:column;align-items:center;width:100%;gap:0;}
