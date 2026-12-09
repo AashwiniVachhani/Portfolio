@@ -377,6 +377,30 @@
     .modal-window{padding:1.5rem;}
     .case-eyebrow{margin-top:1.8rem;}
   }
+
+  /* MOBILE-ONLY HERO LAYOUT */
+  @media(max-width:600px){
+    .hero-inner{display:flex;flex-direction:column;align-items:center;gap:1rem;padding:1.25rem 1rem 2rem;}
+    .hero-center{order:1;width:100%;}
+    .hero-left{order:2;display:flex;flex-direction:column;align-items:center;width:100%;gap:0;}
+    .hero-left > .hero-travel-photo,
+    .hero-left > .info-card:nth-of-type(2),
+    .hero-left > .info-card:nth-of-type(3),
+    .hero-left > .info-card:nth-of-type(4){display:none;}
+    .hero-left > .info-card:first-of-type{display:flex;width:100%;max-width:500px;min-width:0;transform:none;}
+    .hero-tagline-box{width:100%;max-width:500px;padding:1.25rem 1rem;}
+    .hero-right{order:3;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));width:100%;gap:.75rem;padding-top:0;}
+    .hero-right .skill-card{width:100%;min-width:0;padding:.75rem;transform:none;align-items:flex-start;}
+    .hero-right .skill-icon{width:36px;height:36px;font-size:1.05rem;flex-shrink:0;}
+    .hero-right .skill-label{font-size:.78rem;}
+    .hero-right .skill-sub{font-size:.68rem;}
+    .hero-right .hero-camera-photo{display:none;}
+    .hero-arch-wrap{margin-top:1rem;max-height:none;overflow:visible;min-height:300px;align-items:flex-end;}
+    .hero-arch-bg{width:min(78vw,320px);height:min(82vw,340px);border-radius:180px 180px 0 0;}
+    .hero-photo{width:min(72vw,340px);height:auto;object-fit:contain;}
+    .hero-bubble{left:0;top:8%;font-size:.78rem;padding:.6rem .85rem;}
+  }
+
 </style>
 </head>
 <body>
